@@ -4,7 +4,7 @@
 
 This is a Power BI dashboard I built for *Drinking Water For All* (DWFA), a fictional NGO from my OpenClassrooms Data Analyst course. It turns five public datasets on water access, health, population and political stability into one clear recommendation.
 
-![Data model](images/schema.png)
+![Data model in Power BI: two dimensions (RegionCountry, Year) linked one-to-many to five fact tables](schema.PNG)
 
 ---
 
